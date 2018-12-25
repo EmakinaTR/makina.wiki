@@ -13,6 +13,6 @@ If you are using Ubuntu Bash on Windows, you need make some changes since Ubuntu
 ## Creating and running your nodejs app
 * [nodejs docker app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 
-![Docker images](https://pasteboard.co/HTmvH39x.png)
+![Docker images](https://cdn.pbrd.co/images/HTmvH39x.png)
 
-![Docker sample](https://pasteboard.co/HTmw0hf.png)
+![Docker sample](https://cdn.pbrd.co/images/HTmw0hf.png)
