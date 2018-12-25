@@ -2,16 +2,16 @@ Firstly, you need to install docker to your machine and then you will create a D
 
 # Install Docker
 
-## to Ubuntu
-* [Please follow instructions to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce)
+## Ubuntu
+* [Please follow instructions to install docker on Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce)
 
-## to Windows
-* [Please follow instructions to install docker](https://docs.docker.com/docker-for-windows/install/#install-docker-for-windows-desktop-app)
+## Windows
+* [Please follow instructions to install docker on Windows](https://docs.docker.com/docker-for-windows/install/#install-docker-for-windows-desktop-app)
 
 If you are using Ubuntu Bash on Windows, you need make some changes since Ubuntu Bash can not able to connect to Docker daemon. Please follow instructions mentioned on [this blog post](https://medium.com/@sebagomez/installing-the-docker-client-on-ubuntus-windows-subsystem-for-linux-612b392a44c4).
 
 ## Creating and running your nodejs app
-* [nodejs docker app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
+* [nodejs docker app tutorial](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 
 ![Docker images](https://cdn.pbrd.co/images/HTmvH39x.png)
 
