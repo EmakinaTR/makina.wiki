@@ -6,7 +6,7 @@ Firstly, you need to install docker to your machine and then you will create a D
 * [Please follow instructions to install docker on Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce)
 
 ## Windows
-* [Please follow instructions to install docker on Windows](https://docs.docker.com/docker-for-windows/install/#install-docker-for-windows-desktop-app)
+* [Please follow instructions to install docker on Windows](https://docs.docker.com/docker-for-windows/install/#install-docker-for-windows-desktop-app) (By the way, you don't need a docker id to continue after installation.)
 
 If you are using Ubuntu Bash on Windows, you need make some changes since Ubuntu Bash can not able to connect to Docker daemon. Please follow instructions mentioned on [this blog post](https://medium.com/@sebagomez/installing-the-docker-client-on-ubuntus-windows-subsystem-for-linux-612b392a44c4).
 
