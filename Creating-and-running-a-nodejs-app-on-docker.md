@@ -15,6 +15,6 @@ If you are using Ubuntu Bash on Windows, you need make some changes since Ubuntu
 
 ![Docker images](https://cdn.pbrd.co/images/HTmJ8OE.png)
 
-As you may notice image is too large, therefore for production scenarios alphine version should be considered. Furthermore you can check optimazed prebuilt official images from here: [https://hub.docker.com/](https://hub.docker.com/)
+As you may notice image file is too large. Therefore, for production scenarios alphine version should be considered. Furthermore, you can check optimized pre-built official images from here: [https://hub.docker.com/](https://hub.docker.com/)
 
 ![Docker sample](https://cdn.pbrd.co/images/HTmw0hf.png)
