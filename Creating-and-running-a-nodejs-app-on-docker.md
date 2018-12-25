@@ -13,6 +13,8 @@ If you are using Ubuntu Bash on Windows, you need make some changes since Ubuntu
 ## Creating and running your nodejs app
 * [nodejs docker app tutorial](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 
-![Docker images](https://cdn.pbrd.co/images/HTmvH39x.png)
+![Docker images](https://cdn.pbrd.co/images/HTmJ8OE.png)
+
+As you may notice image is too large, therefore for production scenarios alphine version should be considered. Furthermore you can check optimazed prebuilt official images from here: [https://hub.docker.com/](https://hub.docker.com/)
 
 ![Docker sample](https://cdn.pbrd.co/images/HTmw0hf.png)
