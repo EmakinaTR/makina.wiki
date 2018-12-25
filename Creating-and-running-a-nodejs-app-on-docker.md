@@ -1,0 +1,18 @@
+Firstly, you need to install docker to your machine and then you will create a Docker image with a `Dockerfile` inside of your nodejs app. Then , you can run your Docker image.
+
+# Install Docker
+
+## to Ubuntu
+* [Please follow instructions to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce)
+
+## to Windows
+* [Please follow instructions to install docker](https://docs.docker.com/docker-for-windows/install/#install-docker-for-windows-desktop-app)
+
+If you are using Ubuntu Bash on Windows, you need make some changes since Ubuntu Bash can not able to connect to Docker daemon. Please follow instructions mentioned on [this blog post](https://medium.com/@sebagomez/installing-the-docker-client-on-ubuntus-windows-subsystem-for-linux-612b392a44c4).
+
+## Creating and running your nodejs app
+* [nodejs docker app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
+
+![Docker images](https://pasteboard.co/HTmvH39x.png)
+
+![Docker sample](https://pasteboard.co/HTmw0hf.png)
